@@ -38544,5 +38544,13 @@
     "weight": 55.0,
     "class": "B2",
     "profileCheckedAt": "2026-11-28T08:41:15+09:00"
+  },
+  "5241": {
+    "period": 130,
+    "branch": "香川",
+    "origin": "愛媛県",
+    "weight": 50.0,
+    "class": "B1",
+    "profileCheckedAt": "2026-12-10T14:51:53+09:00"
   }
 }
