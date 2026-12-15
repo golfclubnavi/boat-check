@@ -38552,5 +38552,13 @@
     "weight": 50.0,
     "class": "B1",
     "profileCheckedAt": "2026-12-10T14:51:53+09:00"
+  },
+  "4167": {
+    "period": 90,
+    "branch": "徳島",
+    "origin": "徳島県",
+    "weight": 56.0,
+    "class": "B1",
+    "profileCheckedAt": "2026-12-15T21:13:35+09:00"
   }
 }
