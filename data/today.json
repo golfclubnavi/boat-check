@@ -1,6 +1,6 @@
 {
   "schemaVersion": "56.0",
-  "updatedAt": "2026-12-24T00:02:05+09:00",
+  "updatedAt": "2026-12-24T05:32:40+09:00",
   "dateJST": "20261224",
   "source": "BOAT RACE official public pages",
   "mode": "live",
@@ -688,7 +688,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=1&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=1&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -56474,7 +56474,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=1&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=1&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -64099,7 +64099,7 @@
           ]
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "02",
@@ -65188,7 +65188,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=2&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=2&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -187204,7 +187204,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=2&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=2&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -199169,7 +199169,7 @@
           ]
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "06",
@@ -200095,7 +200095,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=6&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=6&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -294647,7 +294647,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=6&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=6&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -305103,7 +305103,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "08",
@@ -305721,7 +305721,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=8&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=8&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -345631,7 +345631,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=8&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=8&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -352153,7 +352153,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "09",
@@ -353279,7 +353279,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=9&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=9&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -476773,7 +476773,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=9&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=9&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -488945,7 +488945,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "10",
@@ -489006,7 +489006,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=10&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=10&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -489518,7 +489518,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=10&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=10&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -490009,7 +490009,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "11",
@@ -490997,7 +490997,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=11&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=11&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -587852,7 +587852,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=11&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=11&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -598542,7 +598542,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "13",
@@ -598606,7 +598606,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=13&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=13&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -610923,7 +610923,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=13&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=13&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -611418,7 +611418,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "15",
@@ -611484,7 +611484,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=15&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=15&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -620446,7 +620446,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=15&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=15&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -620947,7 +620947,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "18",
@@ -621014,7 +621014,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=18&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=18&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -633660,7 +633660,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=18&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=18&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -634173,7 +634173,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "19",
@@ -635228,7 +635228,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=19&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=19&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -737575,7 +737575,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=19&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=19&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -748933,7 +748933,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "20",
@@ -749627,7 +749627,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=20&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=20&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -797914,7 +797914,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=20&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=20&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -805395,7 +805395,7 @@
           ]
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "23",
@@ -806397,7 +806397,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=23&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=23&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -910279,7 +910279,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=23&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=23&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -920942,7 +920942,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     },
     {
       "venueCode": "24",
@@ -921003,7 +921003,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=24&ymd=20261224&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=24&ymd=20261224&race=1&md=V",
-          "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+          "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
         },
         {
           "raceNo": 2,
@@ -921515,7 +921515,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=24&ymd=20261224&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=24&ymd=20261224&race=1&md=V",
-              "oddsLastAttemptAt": "2026-12-24T00:01:45+09:00"
+              "oddsLastAttemptAt": "2026-12-24T05:32:21+09:00"
             },
             {
               "raceNo": 2,
@@ -922012,7 +922012,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2026-12-24T00:02:05+09:00"
+      "meetDataLiveUpdatedAt": "2026-12-24T05:32:40+09:00"
     }
   ],
   "errors": [],
