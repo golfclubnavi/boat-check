@@ -1,6 +1,6 @@
 {
   "schemaVersion": "56.0",
-  "updatedAt": "2027-01-02T00:16:42+09:00",
+  "updatedAt": "2027-01-02T06:45:20+09:00",
   "dateJST": "20270102",
   "source": "BOAT RACE official public pages",
   "mode": "live",
@@ -69,7 +69,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=1&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=1&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -581,7 +581,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=1&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=1&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -1078,7 +1078,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:19+09:00"
     },
     {
       "venueCode": "03",
@@ -1139,7 +1139,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=3&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=3&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -1651,7 +1651,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=3&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=3&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -2142,7 +2142,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:19+09:00"
     },
     {
       "venueCode": "06",
@@ -3057,7 +3057,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=6&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=6&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -97396,7 +97396,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=6&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=6&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -107829,7 +107829,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:19+09:00"
     },
     {
       "venueCode": "07",
@@ -107896,7 +107896,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=7&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=7&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -116531,7 +116531,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=7&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=7&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -117047,7 +117047,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:19+09:00"
     },
     {
       "venueCode": "08",
@@ -117648,7 +117648,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=8&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=8&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -156268,7 +156268,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=8&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=8&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -162624,7 +162624,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:19+09:00"
     },
     {
       "venueCode": "09",
@@ -163467,7 +163467,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=9&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=9&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -232383,7 +232383,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=9&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=9&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -241700,7 +241700,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:19+09:00"
     },
     {
       "venueCode": "10",
@@ -241762,7 +241762,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=10&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=10&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -242296,7 +242296,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=10&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=10&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -242814,7 +242814,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:19+09:00"
     },
     {
       "venueCode": "12",
@@ -242878,7 +242878,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=12&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=12&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -243390,7 +243390,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=12&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=12&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -243887,7 +243887,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:19+09:00"
     },
     {
       "venueCode": "14",
@@ -245055,7 +245055,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=14&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=14&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -246163,7 +246163,8 @@
             "racePage": "https://race.boatcast.jp/replay?jo=14&ymd=20270102&race=2&md=V",
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=14&ymd=20270102&race=2&md=T"
           },
-          "officialReplayPage": "https://race.boatcast.jp/replay?jo=14&ymd=20270102&race=2&md=V"
+          "officialReplayPage": "https://race.boatcast.jp/replay?jo=14&ymd=20270102&race=2&md=V",
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 3,
@@ -373648,7 +373649,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=14&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=14&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -374756,7 +374757,8 @@
                 "racePage": "https://race.boatcast.jp/replay?jo=14&ymd=20270102&race=2&md=V",
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=14&ymd=20270102&race=2&md=T"
               },
-              "officialReplayPage": "https://race.boatcast.jp/replay?jo=14&ymd=20270102&race=2&md=V"
+              "officialReplayPage": "https://race.boatcast.jp/replay?jo=14&ymd=20270102&race=2&md=V",
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 3,
@@ -386289,7 +386291,7 @@
           ]
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:19+09:00"
     },
     {
       "venueCode": "15",
@@ -387040,7 +387042,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=15&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=15&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -420883,7 +420885,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=15&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=15&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -428378,7 +428380,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:19+09:00"
     },
     {
       "venueCode": "16",
@@ -429472,7 +429474,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=16&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=16&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -547453,7 +547455,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=16&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=16&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -559364,7 +559366,7 @@
           ]
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:20+09:00"
     },
     {
       "venueCode": "17",
@@ -559980,7 +559982,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=17&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=17&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -598188,7 +598190,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=17&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=17&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -604508,7 +604510,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:20+09:00"
     },
     {
       "venueCode": "18",
@@ -605100,7 +605102,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=18&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=18&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -605678,7 +605680,8 @@
             "racePage": "https://race.boatcast.jp/replay?jo=18&ymd=20270102&race=2&md=V",
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=18&ymd=20270102&race=2&md=T"
           },
-          "officialReplayPage": "https://race.boatcast.jp/replay?jo=18&ymd=20270102&race=2&md=V"
+          "officialReplayPage": "https://race.boatcast.jp/replay?jo=18&ymd=20270102&race=2&md=V",
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 3,
@@ -645194,7 +645197,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=18&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=18&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -645772,7 +645775,8 @@
                 "racePage": "https://race.boatcast.jp/replay?jo=18&ymd=20270102&race=2&md=V",
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=18&ymd=20270102&race=2&md=T"
               },
-              "officialReplayPage": "https://race.boatcast.jp/replay?jo=18&ymd=20270102&race=2&md=V"
+              "officialReplayPage": "https://race.boatcast.jp/replay?jo=18&ymd=20270102&race=2&md=V",
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 3,
@@ -651655,7 +651659,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:20+09:00"
     },
     {
       "venueCode": "19",
@@ -652490,7 +652494,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=19&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=19&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -724172,7 +724176,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=19&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=19&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -733376,7 +733380,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:20+09:00"
     },
     {
       "venueCode": "21",
@@ -734388,7 +734392,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=21&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=21&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -735441,7 +735445,8 @@
             "racePage": "https://race.boatcast.jp/replay?jo=21&ymd=20270102&race=2&md=V",
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=21&ymd=20270102&race=2&md=T"
           },
-          "officialReplayPage": "https://race.boatcast.jp/replay?jo=21&ymd=20270102&race=2&md=V"
+          "officialReplayPage": "https://race.boatcast.jp/replay?jo=21&ymd=20270102&race=2&md=V",
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 3,
@@ -835704,7 +835709,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=21&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=21&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -836757,7 +836762,8 @@
                 "racePage": "https://race.boatcast.jp/replay?jo=21&ymd=20270102&race=2&md=V",
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=21&ymd=20270102&race=2&md=T"
               },
-              "officialReplayPage": "https://race.boatcast.jp/replay?jo=21&ymd=20270102&race=2&md=V"
+              "officialReplayPage": "https://race.boatcast.jp/replay?jo=21&ymd=20270102&race=2&md=V",
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 3,
@@ -846871,7 +846877,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:20+09:00"
     },
     {
       "venueCode": "23",
@@ -847859,7 +847865,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=23&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=23&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -948921,7 +948927,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=23&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=23&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -959740,7 +959746,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:20+09:00"
     },
     {
       "venueCode": "24",
@@ -960273,7 +960279,7 @@
             "exhibitionPage": "https://race.boatcast.jp/replay?jo=24&ymd=20270102&race=1&md=T"
           },
           "officialReplayPage": "https://race.boatcast.jp/replay?jo=24&ymd=20270102&race=1&md=V",
-          "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+          "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
         },
         {
           "raceNo": 2,
@@ -984284,7 +984290,7 @@
                 "exhibitionPage": "https://race.boatcast.jp/replay?jo=24&ymd=20270102&race=1&md=T"
               },
               "officialReplayPage": "https://race.boatcast.jp/replay?jo=24&ymd=20270102&race=1&md=V",
-              "oddsLastAttemptAt": "2027-01-02T00:16:17+09:00"
+              "oddsLastAttemptAt": "2027-01-02T06:44:55+09:00"
             },
             {
               "raceNo": 2,
@@ -989948,7 +989954,7 @@
           "races": []
         }
       ],
-      "meetDataLiveUpdatedAt": "2027-01-02T00:16:42+09:00"
+      "meetDataLiveUpdatedAt": "2027-01-02T06:45:20+09:00"
     }
   ],
   "errors": [],
